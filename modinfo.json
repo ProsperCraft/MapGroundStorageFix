@@ -1,0 +1,17 @@
+{
+  "type": "code",
+  "modid": "prospermapgroundstoragefix",
+  "name": "Map Ground Storage Fix",
+  "authors": [
+    "ProsperCraft"
+  ],
+  "description": "Stops the world map from crashing the game on ground-storage piles with missing data; draws a gray pixel instead and logs the spot.",
+  "version": "1.0.1",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": false,
+  "dependencies": {
+    "game": "1.22.7",
+    "survival": "*"
+  }
+}
