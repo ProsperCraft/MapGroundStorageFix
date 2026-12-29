@@ -88,6 +88,7 @@ static void Run()
     Throws<NullReferenceException>(() => MapFixture.Render(ground, api, pos), "Unpatching must restore original failure");
     Throws<NullReferenceException>(() => ground.GetColor(api, pos), "Direct block calls must remain unchanged");
     Check(Harmony.GetPatchInfo(MapColorGuard.Target)?.Owners.Contains(harmony.Id) != true, "Map patch must be removed on disposal");
+    checks += ParticleTests.Run();
     Console.WriteLine($"{checks} checks passed against installed game assemblies.");
 }
 
